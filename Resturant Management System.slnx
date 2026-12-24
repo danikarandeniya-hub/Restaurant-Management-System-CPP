@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Resturant Management System/Resturant Management System.vcxproj" Id="8c8500b0-4bcf-45d5-bf8f-d48533f955de" />
+</Solution>
